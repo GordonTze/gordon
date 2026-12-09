@@ -2,7 +2,7 @@
 
 > An interactive 3D topographic timeline where each peak and valley marks a stage of personal growth. Follow the dashed trail across 8 checkpoints on a pastel Gaussian heightfield — each one opens a handcrafted clay-style diorama.
 
-![Status](https://img.shields.io/badge/status-stable-green.svg)
+ 
 
 ---
 
@@ -12,19 +12,16 @@
 
 The main view — a 3D Gaussian heightfield with 22 cyan contour lines, 8 checkpoint flags (gold finials, pink striped flags), and a 4px dashed trail connecting them. Auto-rotates after 4 seconds of inactivity.
 
-![Terrain Overview](screenshots/terrain-overview.png)
 
 ### 2. Checkpoint Diorama Scene
 
 Clicking a checkpoint flies the camera there, then auto-opens a near-fullscreen scene panel. Each checkpoint has a unique handcrafted clay-style diorama (this is checkpoint 4 — "Growth", a construction site with a swinging crane). The studio cyclorama background provides a seamless peach-to-blue gradient with atmospheric fog.
 
-![Diorama Scene](screenshots/diorama-scene.png)
 
 ### 3. Sign Card Detail
 
 The paper-like sign card at the top of each scene — a periwinkle-to-lavender diagonal gradient with navy serif text (Playfair Display). The label is perfectly centered with equal left/right margins, the title renders at black weight (900), and the subtitle sits below in semibold italic.
 
-![Sign Card Detail](screenshots/sign-card-closeup.png)
 
 ---
 
